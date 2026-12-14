@@ -1,0 +1,31 @@
+{
+  "name": "smart-company-attendance",
+  "version": "1.0.0",
+  "description": "Smart Company Student Attendance Management System with Wi-Fi & Geolocation verification, ₹200 late penalty automation, Leave management, and scheduled 11AM/3PM parent notifications.",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test server/tests/attendance.test.js",
+    "build:client": "npm --prefix client run build",
+    "install:all": "npm install && npm --prefix client install"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "ipaddr.js": "^2.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.10.0",
+    "pdfkit": "^0.15.1",
+    "pg": "^8.13.1",
+    "qrcode": "^1.5.4"
+  }
+}
